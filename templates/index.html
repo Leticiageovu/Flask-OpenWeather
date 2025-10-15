@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+  <div class="container">
+    <form method="POST">
+      <input type="text" name="cidade" placeholder="Digite a cidade..." required>
+      <button type="submit">Buscar</button>
+    </form>
+
+    {% if erro %}
+      <p class="erro">{{ erro }}</p>
+    {% endif %}
+
+    {% if clima %}
+      <div class="card">
+        <h2>{{ clima.cidade }} - {{ clima.pais }}</h2>
+        <img src="http://openweathermap.org/img/wn/{{ clima.icone }}@2x.png" alt="clima" class="weather-box">
+        <p class="temp">{{ clima.temp }}°C</p>
+        <p>{{ clima.descricao|capitalize }}</p>
+        <p>Sensação térmica: {{ clima.sensacao }}°C</p>
+        <p>Umidade: {{ clima.umidade }}%</p>
+      </div>
+    {% endif %}
+  </div>
+{% endblock %}
