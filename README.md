@@ -1,4 +1,30 @@
-# Projeto Flask - Consulta de Clima
+# 🌦️ Clima Tempo — Aplicação Flask + OpenWeather
+
+Este projeto é uma aplicação web desenvolvida em Python com Flask, que consome a API do OpenWeather para exibir o clima em tempo real de qualquer cidade do mundo.
+O usuário pode digitar o nome da cidade e receber informações como temperatura atual, sensação térmica, condição do tempo e umidade do ar.
+
+
+# 🚀 Tecnologias utilizadas
+
+- Python 3
+
+- Flask
+
+- HTML5 / CSS3
+
+- OpenWeather API
+  
+
+# 🌍 Funcionalidades
+
+Busca de clima em tempo real por nome da cidade
+
+Exibição da temperatura atual, sensação térmica, umidade e descrição do tempo
+
+Interface responsiva e moderna
+
+Integração com a API do OpenWeather
+
 
 
 ## Como rodar (resumo)
