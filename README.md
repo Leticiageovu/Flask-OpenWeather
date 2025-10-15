@@ -25,8 +25,6 @@ Interface responsiva e moderna
 
 Integração com a API do OpenWeather
 
-
-
 ## Como rodar (resumo)
 1. Crie e ative um ambiente virtual:
 - Windows (PowerShell):
@@ -45,16 +43,14 @@ python3 -m venv venv
 source venv/bin/activate
 ```
 
-
 2. Instale dependências:
 ```bash
 pip install -r requirements.txt
 python app.py
+```
 
-<img width="642" height="342" alt="OpenWeather_telaprincipal" src="https://github.com/user-attachments/assets/8d93e7c6-eb3c-47a6-848c-be444184965a" />
-
+3. PROJETO RODANDO:
+   
 <img width="533" height="306" alt="OpenWeather_campodepesquisa" src="https://github.com/user-attachments/assets/bd5045b7-30db-4c59-94d0-5f942808de74" />
 
-<img width="392" height="600" alt="OpenWeather_resultadodapesquisa" src="https://github.com/user-attachments/assets/e54c956f-599f-46e7-8cef-141568e57a6e" />
-
-<img width="374" height="605" alt="OpenWeather_outrosresultado" src="https://github.com/user-attachments/assets/c128bc2c-893f-4d22-9299-0a52f11d11d4" />
+<img width="392" height="600" alt="OpenWeather_resultadodapesquisa" src="https://github.com/user-attachments/assets/e54c956f-599f-46e7-8cef-141568e57a6e" /> <img width="374" height="605" alt="OpenWeather_outrosresultado" src="https://github.com/user-attachments/assets/c128bc2c-893f-4d22-9299-0a52f11d11d4" />
